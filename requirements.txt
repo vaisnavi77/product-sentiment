@@ -1,0 +1,11 @@
+flask
+flask-cors
+selenium
+webdriver-manager
+textblob
+bs4
+pymongo
+pandas
+numpy
+gunicorn
+psycopg2-binary
